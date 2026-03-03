@@ -1,0 +1,39 @@
+﻿<UserControl
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d"
+    x:Class="ExamApp.Pages.UserControls.Admin.ViewUsers"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid RowDefinitions="Auto">
+        <DataGrid
+            DoubleTapped="ClientDataGrid_DoubleTapped"
+            Grid.Row="0"
+            x:Name="ClientDataGrid">
+            <DataGrid.Columns>
+                <DataGridTextColumn
+                    Binding="{Binding UserID}"
+                    Header="№"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding Login}"
+                    Header="Логин"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding Password}"
+                    Header="Пароль"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding UserName}"
+                    Header="Имя"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding Role.RoleName}"
+                    Header="Роль"
+                    Width="100" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

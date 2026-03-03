@@ -1,0 +1,62 @@
+﻿<Window
+    Title="AdminPage"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d"
+    x:Class="ExamApp.Pages.AdminPage"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid RowDefinitions="Auto, Auto, *">
+        <TextBlock
+            FontSize="20"
+            Grid.Row="0"
+            HorizontalAlignment="Center"
+            Margin="0,20,0,20"
+            Text="Страница Администратора"
+            VerticalAlignment="Center" />
+        <StackPanel
+            Grid.Row="1"
+            HorizontalAlignment="Center"
+            Orientation="Horizontal"
+            Spacing="20"
+            VerticalAlignment="Center">
+           
+            <Button
+                Click="ViewRequestsButtonClick"
+                Content="Просмотр заявок"
+                FontSize="20"
+                Height="40"
+                Width="200"
+                x:Name="ViewRequestsButton" />
+            <Button
+                Click="ViewUsersButtonClick"
+                Content="Просмотр пользователей"
+                FontSize="20"
+                Height="40"
+                Width="200"
+                x:Name="ViewUsersButton" /> 
+        <Button
+Click="CreateRequestsButton_Click"
+Content="Создание заявки"
+FontSize="20"
+    Height="40"
+    Width="200"
+    x:Name="CreateRequestsButton"
+/>
+<Button
+Click="CreateUsersButton_Click"
+Content="Создание пользователя"
+FontSize="20"
+    Height="40"
+    Width="200"
+    x:Name="CreateUsersButton"
+/>
+</StackPanel>
+        
+			
+        
+        <ContentControl Grid.Row="2" x:Name="MainControl" />
+    </Grid>
+</Window>

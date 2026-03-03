@@ -1,0 +1,49 @@
+﻿<Window
+    Title="ClientPage"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d"
+    x:Class="ExamApp.Pages.ClientPage"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid RowDefinitions="Auto, Auto, *">
+        <TextBlock
+            FontSize="20"
+            Grid.Row="0"
+            HorizontalAlignment="Center"
+            Margin="0,20,0,20"
+            Text="Страница Клиента"
+            VerticalAlignment="Center" />
+
+        <StackPanel
+            Grid.Row="1"
+            HorizontalAlignment="Center"
+            Orientation="Horizontal"
+            Spacing="20"
+            VerticalAlignment="Center">
+
+            <Button
+                Click="ProfileButtonClick"
+                Content="Мой профиль"
+                FontSize="20"
+                Height="40"
+                Width="200"
+                x:Name="ProfileButton" />
+
+
+            <Button
+                Click="CreateRequestButtonClick"
+                Content="Мой профиль"
+                FontSize="20"
+                Height="40"
+                Width="200"
+                x:Name="CreateRequestButton" />
+
+        </StackPanel>
+
+        <ContentControl Grid.Row="2" x:Name="MainContent" />
+    </Grid>
+</Window>

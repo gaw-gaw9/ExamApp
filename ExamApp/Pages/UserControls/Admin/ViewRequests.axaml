@@ -1,0 +1,43 @@
+﻿<UserControl
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d"
+    x:Class="ExamApp.Pages.UserControls.Admin.ViewRequests"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid RowDefinitions="Auto">
+        <DataGrid
+            DoubleTapped="RequestDataGrid_DoubleTapped"
+            Grid.Row="0"
+            x:Name="RequestDataGrid">
+            <DataGrid.Columns>
+                <DataGridTextColumn
+                    Binding="{Binding RequestID}"
+                    Header="№"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding Title}"
+                    Header="Название"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding Description}"
+                    Header="Описание"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding Status}"
+                    Header="Статус"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding DateCreating}"
+                    Header="Дата"
+                    Width="100" />
+                <DataGridTextColumn
+                    Binding="{Binding User.UserName}"
+                    Header="Автор"
+                    Width="100" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

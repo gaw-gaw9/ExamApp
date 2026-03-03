@@ -1,0 +1,44 @@
+<Window
+    Title="ExamApp"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d"
+    x:Class="ExamApp.MainWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid ColumnDefinitions="*" RowDefinitions="Auto, Auto, Auto">
+        <TextBlock
+            FontSize="20"
+            Grid.Row="0"
+            HorizontalAlignment="Center"
+            Text="ExamApp"
+            VerticalAlignment="Center" />
+
+        <StackPanel
+            Grid.Row="1"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Width="300">
+
+            <TextBox
+                FontSize="16"
+                Watermark="Логин"
+                x:Name="LoginBox" />
+
+            <TextBox
+                FontSize="16"
+                Watermark="Пароль"
+                x:Name="PasswordBox" />
+            <Button
+                Click="LoginButtonClick"
+                Content="Войти"
+                FontSize="16"
+                HorizontalAlignment="Stretch"
+                x:Name="LoginButton" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" />
+    </Grid>
+</Window>

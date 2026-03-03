@@ -1,0 +1,109 @@
+﻿<Window
+    Height="450"
+    Padding="20"
+    Title="Create / Edit User"
+    Width="600"
+    mc:Ignorable="d"
+    x:Class="ExamApp.Pages.UserControls.Admin.CreateAndChangeUser"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid ColumnDefinitions="Auto,150,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,*">
+
+
+        <TextBlock
+            Grid.Column="0"
+            Grid.Row="0"
+            Margin="0,0,10,5"
+            Text="ID:"
+            VerticalAlignment="Center" />
+        <TextBox
+            Grid.Column="1"
+            Grid.ColumnSpan="2"
+            Grid.Row="0"
+            IsEnabled="False"
+            x:Name="TxtUserID" />
+
+
+        <TextBlock
+            Grid.Column="0"
+            Grid.Row="1"
+            Margin="0,0,10,5"
+            Text="Login:"
+            VerticalAlignment="Center" />
+        <TextBox
+            Grid.Column="1"
+            Grid.ColumnSpan="2"
+            Grid.Row="1"
+            x:Name="TxtLogin" />
+
+
+        <TextBlock
+            Grid.Column="0"
+            Grid.Row="2"
+            Margin="0,0,10,5"
+            Text="Password:"
+            VerticalAlignment="Center" />
+        <TextBox
+            Grid.Column="1"
+            Grid.ColumnSpan="2"
+            Grid.Row="2"
+            x:Name="TxtPassword" />
+
+
+        <TextBlock
+            Grid.Column="0"
+            Grid.Row="3"
+            Margin="0,0,10,5"
+            Text="Full Name:"
+            VerticalAlignment="Center" />
+        <TextBox
+            Grid.Column="1"
+            Grid.ColumnSpan="2"
+            Grid.Row="3"
+            x:Name="TxtUserName" />
+
+
+        <TextBlock
+            Grid.Column="0"
+            Grid.Row="4"
+            Margin="0,0,10,5"
+            Text="Role:"
+            VerticalAlignment="Center" />
+        <ComboBox
+            Grid.Column="1"
+            Grid.ColumnSpan="2"
+            Grid.Row="4"
+            SelectedItem="{Binding SelectedRole}"
+            x:Name="RoleComboBox">
+            <ComboBox.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding RoleName}" />
+                </DataTemplate>
+            </ComboBox.ItemTemplate>
+        </ComboBox>
+
+        <StackPanel
+            Grid.Column="0"
+            Grid.ColumnSpan="3"
+            Grid.Row="6"
+            HorizontalAlignment="Right"
+            Margin="0,20,0,0"
+            Orientation="Horizontal">
+            <Button
+                Click="DeleteButton_Click"
+                Content="Удалить"
+                FontSize="16"
+                Margin="0,0,15,0"
+                x:Name="DeleteButton" />
+            <Button
+                Click="SaveButton_Click"
+                Content="Сохранить"
+                FontSize="16"
+                x:Name="SaveButton" />
+        </StackPanel>
+
+    </Grid>
+</Window>
